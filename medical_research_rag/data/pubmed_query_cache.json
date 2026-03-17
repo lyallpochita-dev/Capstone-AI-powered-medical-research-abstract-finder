@@ -1,0 +1,720 @@
+{
+  "a94777d19f6a2875c6fbc5612226fc4198fd19d06f3f164a2f98879a8bb2f01e": {
+    "papers": [
+      {
+        "title": "Patient Interest in Exploring Nonsurgical Treatment Approaches for Early-Stage Breast Cancer: A Qualitative Study.",
+        "abstract": "PURPOSE: Advances in radiation therapy have enabled the ability to deliver ablative treatments, but there has been limited application of these treatments to early-stage breast cancers with a goal of omitting surgery. The purpose of this study was to explore patient interest in pursuing nonsurgical treatment approaches for their early-stage breast cancer. METHODS AND MATERIALS: We conducted a qualitative study involving interviews with 21 patients with early-stage breast cancer who were eligible for participation in a phase 2 clinical trial offering omission of definitive surgery. Interviews were transcribed and an inductive, thematic analysis was performed by 3 independent reviewers to generate themes and subthemes. RESULTS: Data analysis revealed the following factors that affected patient willingness and desire to explore nonsurgical treatment options: (1) perceptions and feelings about their cancer; (2) current quality of life and the level of support available in their daily life; (3) external conversations focusing on family members' and friends' experiences with cancer and/or cancer treatments; (4) personal health care experiences, including their current breast cancer diagnosis; (5) perceptions and feelings about their physicians; (6) conversations with their physicians about their treatment options; and (7) self-identified desire to direct care decisions. Specifically, patients verbalized fearing surgery and surgical recovery; wanting to preserve their breast(s); the prior negative surgical experiences of friends, family, and themselves; a desire to receive treatment per the latest research; wanting to match the level of treatment with the severity of their cancer; and other comorbidities as reasons for wanting to explore omitting surgery. CONCLUSIONS: Our findings demonstrate an unmet need directed by patient interest to explore nonsurgical options for early-stage, biologically favorable breast cancer. These results may shape conversations around shared decision-making and clinical trial design, and result in more personalized treatment options for women with early-stage breast cancer.",
+        "year": 2024,
+        "journal": "International journal of radiation oncology, biology, physics",
+        "pmid": "37802228",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/37802228"
+      },
+      {
+        "title": "Partial Breast Irradiation for Early-Stage Breast Cancer: Advances, Challenges, and Future Directions-A Narrative Review.",
+        "abstract": "Advances in breast cancer treatment have shifted the focus from maximizing local control to balancing oncologic efficacy with treatment de-escalation and toxicity reduction. Whole-breast irradiation (WBI) following breast-conserving surgery remains the standard of care, but with up to 90% of recurrences occurring near the tumor bed, partial breast irradiation (PBI) has emerged as a viable alternative. Large randomized controlled trials (such as IMPORT LOW, Florence, and GEC-ESTRO) have demonstrated comparable ipsilateral breast tumor recurrence (IBTR) rates between PBI and WBI, reinforcing its oncologic safety in well-selected patients. However, challenges remain in optimizing fractionation schedules, refining patient selection, and minimizing late toxicity. Recent innovations, including MRI-guided radiotherapy (MRgRT) and neoadjuvant PBI, offer improved tumor targeting, real-time plan adaptation, and enhanced normal tissue sparing. These advancements hold promise for further reducing radiation-related morbidity and improving cosmetic outcomes. As PBI progresses, integrating novel imaging modalities and hypofractionated regimens will be crucial to refining protocols. This review synthesizes the latest evidence on PBI techniques, clinical outcomes, and emerging technologies to guide future research and clinical decision-making in precision breast radiotherapy.",
+        "year": 2025,
+        "journal": "Tomography (Ann Arbor, Mich.)",
+        "pmid": "40560005",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/40560005"
+      },
+      {
+        "title": "Breast cancer: an up-to-date review and future perspectives.",
+        "abstract": "Breast cancer is the most common cancer worldwide. The occurrence of breast cancer is associated with many risk factors, including genetic and hereditary predisposition. Breast cancers are highly heterogeneous. Treatment strategies for breast cancer vary by molecular features, including activation of human epidermal growth factor receptor 2 (HER2), hormonal receptors (estrogen receptor [ER] and progesterone receptor [PR]), gene mutations (e.g., mutations of breast cancer 1/2 [BRCA1/2] and phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha [PIK3CA]) and markers of the immune microenvironment (e.g., tumor-infiltrating lymphocyte [TIL] and programmed death-ligand 1 [PD-L1]). Early-stage breast cancer is considered curable, for which local-regional therapies (surgery and radiotherapy) are the cornerstone, with systemic therapy given before or after surgery when necessary. Preoperative or neoadjuvant therapy, including targeted drugs or immune checkpoint inhibitors, has become the standard of care for most early-stage HER2-positive and triple-negative breast cancer, followed by risk-adapted post-surgical strategies. For ER-positive early breast cancer, endocrine therapy for 5-10 years is essential. Advanced breast cancer with distant metastases is currently considered incurable. Systemic therapies in this setting include endocrine therapy with targeted agents, such as CDK4/6 inhibitors and phosphoinositide 3-kinase (PI3K) inhibitors for hormone receptor-positive disease, anti-HER2 targeted therapy for HER2-positive disease, poly(ADP-ribose) polymerase inhibitors for BRCA1/2 mutation carriers and immunotherapy currently for part of triple-negative disease. Innovation technologies of precision medicine may guide individualized treatment escalation or de-escalation in the future. In this review, we summarized the latest scientific information and discussed the future perspectives on breast cancer.",
+        "year": 2022,
+        "journal": "Cancer communications (London, England)",
+        "pmid": "36074908",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/36074908"
+      },
+      {
+        "title": "The emerging role of immune checkpoint inhibitors for the treatment of breast cancer.",
+        "abstract": "INTRODUCTION: Breast cancer has traditionally been viewed as immunogenically 'cold,' but two immune checkpoint inhibitors have been approved in combination with chemotherapy for PD-L1 positive advanced triple-negative breast cancer (TNBC), and pembrolizumab was also recently approved for early stage TNBC. As the landscape is rapidly evolving, a comprehensive review of checkpoint inhibitors in breast cancer is needed to aid clinicians in selecting appropriate candidates for therapy, and to highlight ongoing promising studies in this area and topics in need of further investigation. AREA COVERED: This review summarizes the latest evidence from completed and ongoing trials of immune checkpoint inhibitors. Ongoing studies were identified using a search of ClinicalTrials.gov with the term 'breast cancer' along with specific checkpoint inhibitor agents. EXPERT OPINION: A number of novel combination strategies are under investigation to enhance response and overcome resistance to immunotherapy, with promising preliminary data from checkpoint inhibitors targeting TIGIT, combinations with small molecule inhibitors such as lenvatinib, and injectable agents directly influencing the immune microenvironment. As immunotherapy enters into the curative setting, biomarkers predictive of immunotherapy benefit are needed, as PD-L1 status has not been a helpful discriminator in completed trials in early-stage breast cancer.",
+        "year": 2022,
+        "journal": "Expert opinion on investigational drugs",
+        "pmid": "34569400",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/34569400"
+      },
+      {
+        "title": "The Clinical Research and Latest Application of Genomic Assays in Early-Stage Breast Cancer.",
+        "abstract": "Breast cancer is a kind of malignant tumor that seriously endangers women's life and health. Once diagnosed, most patients will receive a combination of treatments to achieve a cure. However, breast cancer is a heterogeneous disease. Even with the same clinical stage and pathological features, its response to treatment and postoperative recurrence risk may still be completely different. With the advent of genomic assay, some patients with early-stage breast cancer who originally needed treatment can still achieve long-term disease-free survival without adjuvant chemotherapy, so as to achieve personalized and accurate treatment mode to a certain extent. In this paper, we reviewed the 5 most widely used and studied genomic panel technologies in breast cancer, namely Oncotype DX, MammaPrint, RecurIndex, PAM50, and EndoPredict, according to accessibility and availability. Based on the results of the completed or ongoing clinical studies, we summarized the origin, applicable population, and clinical efficacy of each detection method, and discussed the potential development prospect of detection technology in the future.",
+        "year": 2022,
+        "journal": "Technology in cancer research & treatment",
+        "pmid": "36976899",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/36976899"
+      }
+    ],
+    "analysis": {
+      "summary_agent": {
+        "summary": "Recent studies have focused on advancing treatment options for early-stage breast cancer, including nonsurgical approaches and innovative radiotherapy techniques, alongside novel immunotherapies and genomic assays to personalize patient care and potentially improve outcomes.",
+        "key_findings": [
+          {
+            "title": "Patient Interest in Exploring Nonsurgical Treatment Approaches for Early-Stage Breast Cancer",
+            "findings": "Patients show willingness to consider nonsurgical options based on fears of surgery, previous negative experiences, and a desire for personalized care."
+          },
+          {
+            "title": "Partial Breast Irradiation for Early-Stage Breast Cancer",
+            "findings": "Partial breast irradiation (PBI) offers comparable safety to whole-breast irradiation (WBI) but faces challenges in patient selection and scheduling; developments in imaging and hypofractionation are promising."
+          },
+          {
+            "title": "Breast cancer: an up-to-date review and future perspectives",
+            "findings": "Treatment is increasingly tailored based on molecular features, with neoadjuvant therapies becoming standard for certain subtypes, reinforcing the need for personalized treatment strategies."
+          },
+          {
+            "title": "The emerging role of immune checkpoint inhibitors for the treatment of breast cancer",
+            "findings": "Checkpoint inhibitors are being integrated into early-stage treatments, particularly for PD-L1 positive triple-negative breast cancer, with ongoing research to improve efficacy."
+          },
+          {
+            "title": "The Clinical Research and Latest Application of Genomic Assays in Early-Stage Breast Cancer",
+            "findings": "Genomic assays enable personalized treatment decisions that may spare some patients from chemotherapy while still achieving long-term disease-free survival."
+          }
+        ],
+        "research_trends": [
+          "Increased patient interest in nonsurgical treatment options.",
+          "Innovations in partial breast irradiation techniques and patient selection.",
+          "Emphasis on neoadjuvant therapies and personalized medicine based on tumor biology.",
+          "Integration of immunotherapy in early-stage treatment regimens.",
+          "Utilization of genomic assays to direct treatment decisions."
+        ],
+        "citations": [
+          {
+            "title": "Patient Interest in Exploring Nonsurgical Treatment Approaches for Early-Stage Breast Cancer",
+            "year": 2024,
+            "journal": "International journal of radiation oncology, biology, physics",
+            "pmid": "37802228",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/37802228"
+          },
+          {
+            "title": "Partial Breast Irradiation for Early-Stage Breast Cancer: Advances, Challenges, and Future Directions",
+            "year": 2025,
+            "journal": "Tomography (Ann Arbor, Mich.)",
+            "pmid": "40560005",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/40560005"
+          },
+          {
+            "title": "Breast cancer: an up-to-date review and future perspectives",
+            "year": 2022,
+            "journal": "Cancer communications (London, England)",
+            "pmid": "36074908",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/36074908"
+          },
+          {
+            "title": "The emerging role of immune checkpoint inhibitors for the treatment of breast cancer",
+            "year": 2022,
+            "journal": "Expert opinion on investigational drugs",
+            "pmid": "34569400",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/34569400"
+          },
+          {
+            "title": "The Clinical Research and Latest Application of Genomic Assays in Early-Stage Breast Cancer",
+            "year": 2022,
+            "journal": "Technology in cancer research & treatment",
+            "pmid": "36976899",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/36976899"
+          }
+        ]
+      },
+      "research_agent": {
+        "focus": "Latest treatments for early-stage breast cancer, including nonsurgical options, partial breast irradiation, immunotherapy, and genomic assays.",
+        "evidence_strength": "Varied; includes qualitative studies, narrative reviews, and systematic reviews of clinical trials.",
+        "notable_gaps": "Lack of comprehensive studies on patient preferences for nonsurgical options; limited understanding of biomarkers for immunotherapy; need for optimization in genomic assays and patient selection.",
+        "cited_pmids": [
+          "37802228",
+          "40560005",
+          "36074908",
+          "34569400",
+          "36976899"
+        ]
+      },
+      "methodology_agent": {
+        "methodology_concerns": [
+          {
+            "title": "Patient Interest in Exploring Nonsurgical Treatment Approaches for Early-Stage Breast Cancer: A Qualitative Study.",
+            "concerns": [
+              "Qualitative nature limits generalizability of findings.",
+              "Sample size of 21 may not adequately represent broader patient populations.",
+              "Reliance on self-reported data could introduce bias."
+            ]
+          },
+          {
+            "title": "Partial Breast Irradiation for Early-Stage Breast Cancer: Advances, Challenges, and Future Directions-A Narrative Review.",
+            "concerns": [
+              "Narrative review may lack systematic methodology.",
+              "Potential bias in selecting studies to review.",
+              "Lack of primary data limits strength of conclusions."
+            ]
+          },
+          {
+            "title": "Breast cancer: an up-to-date review and future perspectives.",
+            "concerns": [
+              "Review nature may not provide deep insight into specific treatment efficacy.",
+              "Variability in treatment response not adequately quantified.",
+              "Future perspectives may rely on speculative assumptions."
+            ]
+          },
+          {
+            "title": "The emerging role of immune checkpoint inhibitors for the treatment of breast cancer.",
+            "concerns": [
+              "Lack of meta-analysis to consolidate findings from multiple studies.",
+              "Focus on ongoing studies may overlook critical flaws in completed trials.",
+              "Limited discussion of side effects and long-term outcomes."
+            ]
+          },
+          {
+            "title": "The Clinical Research and Latest Application of Genomic Assays in Early-Stage Breast Cancer.",
+            "concerns": [
+              "Review lacks clinical trial data backing the genomic assays.",
+              "May not capture evolving nature of genomic technologies over time.",
+              "No exploration of cost-effectiveness of genomic testing."
+            ]
+          }
+        ],
+        "study_limitations": [
+          {
+            "title": "Patient Interest in Exploring Nonsurgical Treatment Approaches for Early-Stage Breast Cancer: A Qualitative Study.",
+            "limitations": [
+              "Limited demographic diversity within the sample.",
+              "Potential for recall bias in patient discussions about treatment.",
+              "Findings may not translate to longitudinal treatment decisions."
+            ]
+          },
+          {
+            "title": "Partial Breast Irradiation for Early-Stage Breast Cancer: Advances, Challenges, and Future Directions-A Narrative Review.",
+            "limitations": [
+              "Focus on large trials may not represent smaller or less conventional studies.",
+              "Future recommendations based on preliminary data may be speculative.",
+              "Challenges in patient selection not deeply addressed."
+            ]
+          },
+          {
+            "title": "Breast cancer: an up-to-date review and future perspectives.",
+            "limitations": [
+              "Lack of comprehensive data on treatment outcomes across various subtypes.",
+              "Potential bias towards newer modalities without adequate long-term data.",
+              "Insufficient emphasis on socio-economic influences on treatment access."
+            ]
+          },
+          {
+            "title": "The emerging role of immune checkpoint inhibitors for the treatment of breast cancer.",
+            "limitations": [
+              "Inadequate exploration of patient subgroups who may benefit.",
+              "Lack of detailed analysis on side effects associated with immune therapy.",
+              "Limited discussion on sustainability and scalability of treatment."
+            ]
+          },
+          {
+            "title": "The Clinical Research and Latest Application of Genomic Assays in Early-Stage Breast Cancer.",
+            "limitations": [
+              "Research primarily focused on specific populations, limiting relevance.",
+              "Small sample sizes in some studies undermining general applicability.",
+              "Technological advancements outpacing current research findings."
+            ]
+          }
+        ],
+        "evidence_cautions": [
+          {
+            "title": "Patient Interest in Exploring Nonsurgical Treatment Approaches for Early-Stage Breast Cancer: A Qualitative Study.",
+            "cautions": [
+              "Patient perspectives may evolve with changing circumstances.",
+              "Findings are specific to a phase 2 trial context and may not reflect broader practice.",
+              "Qualitative findings are not a substitute for quantitative efficacy studies."
+            ]
+          },
+          {
+            "title": "Partial Breast Irradiation for Early-Stage Breast Cancer: Advances, Challenges, and Future Directions-A Narrative Review.",
+            "cautions": [
+              "Variability in trial methodologies may affect the reliability of comparing results.",
+              "Outcome measures may differ across trials, making comparisons challenging.",
+              "Emerging technologies could disrupt current findings quickly."
+            ]
+          },
+          {
+            "title": "Breast cancer: an up-to-date review and future perspectives.",
+            "cautions": [
+              "Emerging treatments based on preliminary data may show high variability.",
+              "Recommendations based on current trends may overlook future innovations.",
+              "Patients' unique biological characteristics can affect treatment responses."
+            ]
+          },
+          {
+            "title": "The emerging role of immune checkpoint inhibitors for the treatment of breast cancer.",
+            "cautions": [
+              "Early-stage results may not predict long-term efficacy.",
+              "Study limitations in assessing different mechanisms of action could mislead clinical decisions.",
+              "Ongoing studies may alter current treatment paradigms rapidly."
+            ]
+          },
+          {
+            "title": "The Clinical Research and Latest Application of Genomic Assays in Early-Stage Breast Cancer.",
+            "cautions": [
+              "Genomic assessments may not encompass all relevant factors for treatment decisions.",
+              "Clinical applicability may lag behind technological advancements in genomics.",
+              "Interpretation of results can vary based on laboratory practices."
+            ]
+          }
+        ]
+      },
+      "clinical_agent": {
+        "clinical_relevance": {
+          "main_findings": [
+            "Patient interest in nonsurgical options for early-stage breast cancer is significant, indicating an unmet need.",
+            "Partial breast irradiation (PBI) offers comparable outcomes to whole-breast irradiation (WBI) and is a viable alternative.",
+            "Genomic assays can help tailor treatment, allowing for some patients to avoid chemotherapy."
+          ],
+          "latest_therapies": [
+            "Immune checkpoint inhibitors are emerging for both early-stage and advanced breast cancer, particularly for triple-negative breast cancer.",
+            "Preoperative or neoadjuvant therapies including targeted drugs are becoming standard for certain breast cancer subtypes."
+          ]
+        },
+        "likely_patient_impact": {
+          "benefits": [
+            "Increased options for treatment, potentially improving patient satisfaction and quality of life.",
+            "Possibility of reduced treatment-related morbidity with nonsurgical and de-escalated therapies.",
+            "Better-informed treatment decisions through the use of genomic assays."
+          ],
+          "concerns": [
+            "Patients may experience anxiety regarding the adequacy of nonsurgical treatments.",
+            "Variability in treatment outcomes may pose challenges in tailoring individualized approaches."
+          ]
+        },
+        "practice_considerations": {
+          "for_clinicians": [
+            "Incorporate patient preferences into treatment discussions, particularly for nonsurgical options.",
+            "Stay updated on advancements in genomic assays and their indications in early-stage breast cancer.",
+            "Consider the integration of newer therapies such as immune checkpoint inhibitors in treatment planning."
+          ],
+          "for_clinical_trials": [
+            "Encourage participation in clinical trials to expand treatment options and gather data on emerging therapies.",
+            "Focus on patient-centered trial designs that account for diverse patient perspectives and needs."
+          ]
+        }
+      }
+    }
+  },
+  "1c3d8c9ab271511701df4cd4162fe89ede9e6937d987bb1cc8d24d757e9986e4": {
+    "papers": [
+      {
+        "title": "Atezolizumab and motixafortide, cobimetinib or simlukafusp alfa in pretreated advanced pancreatic cancer: phase I/IIb MORPHEUS-PDAC umbrella study.",
+        "abstract": "BACKGROUND: The MORPHEUS platform comprised multiple open-label, randomized, phase Ib/II trials to identify early signals with different treatment combinations across multiple cancers. MORPHEUS-PDAC (NCT03193190) evaluated atezolizumab combinations in pancreatic ductal adenocarcinoma (PDAC). We describe outcomes with atezolizumab plus either motixafortide, cobimetinib, or two simlukafusp alfa regimens. METHODS: Eligible patients with advanced, pretreated PDAC were randomized to receive second-line (2 L) atezolizumab plus either motixafortide (BL8040; n = 15), cobimetinib (n = 14), simlukafusp alfa every 2 weeks (q2w; n = 15), or simlukafusp alfa every 3 weeks (q3w; n = 16); or control (mFOLFOX6 [n = 25] or gemcitabine plus nab-paclitaxel [n = 25]). Patients experiencing disease progression or toxicity who met eligibility criteria were enrolled to receive third-line (3 L) atezolizumab plus cobimetinib (n = 14), or atezolizumab plus simlukafusp alfa q2w (n = 1) or q3w (n = 6). Primary endpoints were objective response rates (ORRs) per RECIST 1.1 and safety. RESULTS: ORRs were 7.1% with atezolizumab-simlukafusp alfa q2w, 8.7% with mFOLFOX6 (both 2 L; 0% in other arms), 14.3% with atezolizumab-cobimetinib, and 16.7% with atezolizumab-simlukafusp alfa q3w (both 3 L). Grade 3-5 adverse event rates were 53.3% (2 L atezolizumab-motixafortide), 64.3% (2 L atezolizumab-cobimetinib), 57.1% (2 L atezolizumab-simlukafusp alfa q2w), 53.3% (2 L atezolizumab-simlukafusp alfa q3w), 63.0% (2 L mFOLFOX6 or gemcitabine-nab-paclitaxel), 50.0% (3 L atezolizumab-cobimetinib), and 100% (3 L atezolizumab-simlukafusp alfa q3w). CONCLUSIONS: The overall safety of atezolizumab combinations was manageable and consistent with each agent's known safety profile. This novel trial design enabled rapid evaluations of 3 atezolizumab combinations; all had limited efficacy as 2 L or 3 L treatment for metastatic PDAC. New treatments are needed to improve outcomes in previously treated PDAC.",
+        "year": 2026,
+        "journal": "The oncologist",
+        "pmid": "41741368",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41741368"
+      },
+      {
+        "title": "The role of surgical resection, locoregional liver-directed treatments, and continuous systemic treatment in patients with liver metastatic pancreatic cancers.",
+        "abstract": "BACKGROUND: No consistent clinical criteria and multimodal approaches to manage liver metastatic pancreatic cancer patients after effective systemic treatment have been developed. This study aims to assess the efficacy of surgical resection, liver-directed local therapy, or continuous systemic treatment in liver metastatic pancreatic cancer patients with favorable systemic treatment response. MATERIALS AND METHODS: It was a retrospective observational study on 360 patients with liver metastatic pancreatic cancer. Patients were divided into four groups according to the treatment methods they received: surgery with/without liver-directed local therapy; non-surgery with/without liver-directed local therapy. Their overall survival (OS) and progression-free survival (PFS) were compared. RESULTS: Forty-eight patients underwent surgery after systemic treatment. Patients who underwent surgery with liver-directed local therapy had superior outcomes than those who had only surgery without liver-directed local therapy (median OS: 47.2 vs. 18.3 months, P = 0.035; median PFS: 28.5 vs. 12.1 months, P = 0.017) and nonsurgical treatment (median OS: 47.2 vs. 19.1 months, P = 0.001; median PFS: 28.5 vs. 10.2 months, P = 0.002). Patients who underwent surgery without liver-directed local therapy had a similar prognosis as those with nonsurgical treatment. The OS of the non-surgery with liver-directed local therapy group was not significantly different from that of the non-surgery without liver-directed local therapy group (median OS: 19.0 vs. 11.5 months, P = 0.302). However, the PFS of the former was significantly superior to that of the latter (median PFS: 13.9 vs. 8.2 months, P = 0.037). CONCLUSION: Surgical resection with liver-directed local therapy is the best approach to improve outcomes for liver metastatic pancreatic cancer patients after systemic treatment. Resection of the primary tumor or liver-directed local therapy alone, compared to continuous systemic treatment, failed to extend liver metastatic pancreatic cancer patient survival.",
+        "year": 2026,
+        "journal": "International journal of surgery (London, England)",
+        "pmid": "41731869",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41731869"
+      },
+      {
+        "title": "Therapeutic Potential of Fingolimod and Dimethyl Fumarate in Preclinical Pancreatic Cancer Models.",
+        "abstract": "OBJECTIVES: The five-year survival rate for pancreatic cancer is notably low, posing a significant challenge to patient health. The primary treatments are radiotherapy and chemotherapy, sometimes combined with targeted therapy; however, their clinical benefits are limited. Therefore, developing new models to evaluate the therapeutic potential of novel molecules is essential. Fingolimod and Dimethyl Fumarate (DMF), currently used to treat multiple sclerosis, have recently been shown to have anti-cancer effects in several preclinical tumor models. This study aims to evaluate the therapeutic potential of Fingolimod and DMF in pancreatic cancer by investigating their respective in vitro cytotoxicity and in vivo antitumor effects. METHODS: In this study, we evaluated for the first time these two drugs in pancreatic preclinical models in vitro using 3D spheroid tumor models and in vivo, which are compared to two standard-of-care consisting of Gemcitabine and Erlotinib. RESULTS: In vitro, both Fingolimod and DMF induced cytotoxicity in spheroids from two pancreatic cell lines. Additionally, Fingolimod and DMF displayed anticancer effects in two subcutaneous xenograft models using PANC-1 and CFPAC-1 cells. CONCLUSIONS: Although the responses observed with Fingolimod and DMF were similar to those of Gemcitabine and Erlotinib, these findings indicate a potential emerging interest in Fingolimod and DMF for the treatment of pancreatic cancer. However, further work is still necessary to fully characterize how these drugs affect tumor progression.",
+        "year": 2026,
+        "journal": "Oncology research",
+        "pmid": "41799523",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41799523"
+      },
+      {
+        "title": "Early cellular plasticity promotes progression and dissemination in pancreatic adenocarcinoma.",
+        "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains one of the most lethal malignancies, with limited therapeutic success and a persistently low 5-year survival rate. Despite significant advances in genomics and tumor biology, a fundamental challenge persists: to identify the elusive transformation from common benign pancreatic lesions to occasional malignant cellular identity. This review addresses a critical missing link in PDAC pathogenesis, focusing on when and where the switch to malignancy occurs, and why surgical intervention is often insufficient. We explore the biological and spatial-temporal evolution of precancerous lesions, such as PanINs and IPMNs, and examine how phenotypic plasticity and overlapping cellular programs-including squamous transdifferentiation, epithelial-to-mesenchymal transition (EMT), and acquisition of mesenchymal features-contribute to early dissemination, treatment resistance, and surgical failure. Recognizing and characterizing these early molecular events is essential for rethinking therapeutic strategies, identifying actionable biomarkers, and redefining the temporal window when curative intervention is feasible.",
+        "year": 2026,
+        "journal": "Cancer metastasis reviews",
+        "pmid": "41814069",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41814069"
+      },
+      {
+        "title": "Characteristics, Prognosis and Reasons for Opting-Out of Treatment in Patients with Untreated Pancreatic Cancer.",
+        "abstract": "Background: About 40% of patients with pancreatic cancer (PC) are left untreated. Identification of the modifiable factors for opting out could increase the number eligible for treatment. Methods: We first assessed the completeness of registration. Next, we identified patients residing in the North Denmark Region, included 2023/24 in the Danish Pancreas Cancer Database (DPCD), registered as \"no treatment\". We supplemented register data with health record data, including reasons for opting out of treatment. Results: Registration in DPCD was complete compared to the National Clinical Cancer Database, except for one patient. Six patients had other tumors. Of a total of 91 patients, 79% were >75 years old, 2/3 were in performance status (PS) > 2, more than half were socially or physically fragile, while 42% had significant comorbidity. Only 20% were referred to an oncologist. The median overall survival was 2 months, and the 1-year survival was 6%. Clinical stage and PS were prognostic in multivariable analysis. In 70%, poor PS was a reason for opting out of treatment, while 11% declined treatment without objective reasons. Conclusions: Poor PS, frailty, or patients' wishes explained 89% opting out of treatment. On a patient level, modifiable factors seem limited in this population.",
+        "year": 2026,
+        "journal": "Current oncology (Toronto, Ont.)",
+        "pmid": "41744880",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41744880"
+      }
+    ],
+    "analysis": {
+      "summary_agent": {
+        "summary": "Recent research has explored various treatment strategies for early-stage pancreatic cancer, highlighting the need for novel therapeutic approaches and multimodal treatments that combine surgery with systemic therapies.",
+        "key_findings": [
+          {
+            "title": "Atezolizumab and motixafortide, cobimetinib or simlukafusp alfa in pretreated advanced pancreatic cancer: phase I/IIb MORPHEUS-PDAC umbrella study.",
+            "main_results": "Limited efficacy observed in 2nd and 3rd line treatments; the need for new therapeutic options is evident.",
+            "pmid": "41741368"
+          },
+          {
+            "title": "The role of surgical resection, locoregional liver-directed treatments, and continuous systemic treatment in patients with liver metastatic pancreatic cancers.",
+            "main_results": "Surgical resection combined with liver-directed therapy showed significantly improved overall survival and progression-free survival compared to surgery or systemic treatment alone.",
+            "pmid": "41731869"
+          },
+          {
+            "title": "Therapeutic Potential of Fingolimod and Dimethyl Fumarate in Preclinical Pancreatic Cancer Models.",
+            "main_results": "Fingolimod and Dimethyl Fumarate showed cytotoxic effects in vitro and promising antitumor effects in vivo, warranting further investigation.",
+            "pmid": "41799523"
+          },
+          {
+            "title": "Early cellular plasticity promotes progression and dissemination in pancreatic adenocarcinoma.",
+            "main_results": "Identifies the early molecular events and plasticity contributing to the transition from benign to malignant states in pancreatic lesions, emphasizing the need for targeted therapies.",
+            "pmid": "41814069"
+          },
+          {
+            "title": "Characteristics, Prognosis and Reasons for Opting-Out of Treatment in Patients with Untreated Pancreatic Cancer.",
+            "main_results": "Poor performance status and patient preferences were significant factors influencing decisions to forego treatment, highlighting a gap in intervention for eligible patients.",
+            "pmid": "41744880"
+          }
+        ],
+        "research_trends": [
+          "Increasing focus on combination therapy, particularly pairing immunotherapies with targeted agents.",
+          "Exploration of surgical options combined with local therapies for enhancing treatment outcomes.",
+          "Investigation of existing drugs for novel applications in pancreatic cancer treatment.",
+          "Emphasis on understanding tumor biology and early transformation events for better therapeutic strategies.",
+          "Recognition of the socio-demographic factors influencing treatment decisions in patients with pancreatic cancer."
+        ],
+        "citations": [
+          {
+            "title": "Atezolizumab and motixafortide, cobimetinib or simlukafusp alfa in pretreated advanced pancreatic cancer: phase I/IIb MORPHEUS-PDAC umbrella study.",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/41741368"
+          },
+          {
+            "title": "The role of surgical resection, locoregional liver-directed treatments, and continuous systemic treatment in patients with liver metastatic pancreatic cancers.",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/41731869"
+          },
+          {
+            "title": "Therapeutic Potential of Fingolimod and Dimethyl Fumarate in Preclinical Pancreatic Cancer Models.",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/41799523"
+          },
+          {
+            "title": "Early cellular plasticity promotes progression and dissemination in pancreatic adenocarcinoma.",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/41814069"
+          },
+          {
+            "title": "Characteristics, Prognosis and Reasons for Opting-Out of Treatment in Patients with Untreated Pancreatic Cancer.",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/41744880"
+          }
+        ]
+      },
+      "research_agent": {
+        "focus": "Latest treatments for early-stage pancreatic cancer",
+        "evidence_strength": "Mixed",
+        "notable_gaps": [
+          "Limited efficacy of novel drug combinations in advanced stages",
+          "Lack of consensus on clinical criteria for treatment approaches in liver metastatic cases",
+          "Need for more effective therapeutic models for pancreatic cancer",
+          "Insufficient understanding of early cellular transformation to malignancy"
+        ],
+        "cited_pmids": [
+          "41741368",
+          "41731869",
+          "41799523",
+          "41814069",
+          "41744880"
+        ]
+      },
+      "methodology_agent": {
+        "methodology_concerns": [
+          "Several studies utilized small sample sizes, potentially undermining the robustness of results.",
+          "Retrospective nature of some studies can introduce biases, limiting the strength of causal conclusions.",
+          "Lack of standardization in treatment protocols across studies may result in variability in outcomes."
+        ],
+        "study_limitations": [
+          "Patient populations were often heterogeneous, making it difficult to generalize findings.",
+          "Short follow-up periods in some trials may not capture long-term treatment effects.",
+          "Some studies relied on subjective measures of treatment response, which may not always correlate with objective outcomes."
+        ],
+        "evidence_cautions": [
+          "Preclinical models may not accurately replicate human pancreatic cancer biology, limiting applicability of findings.",
+          "Reported results often lack comparison to existing standard therapies, making it challenging to assess incremental benefits.",
+          "Adverse event reporting varies across studies, complicating the evaluation of treatment safety."
+        ]
+      },
+      "clinical_agent": {
+        "clinical_relevance": [
+          {
+            "title": "Atezolizumab and motixafortide, cobimetinib or simlukafusp alfa in pretreated advanced pancreatic cancer: phase I/IIb MORPHEUS-PDAC umbrella study.",
+            "conclusion": "Atezolizumab combinations show limited efficacy as secondary treatment options."
+          },
+          {
+            "title": "The role of surgical resection, locoregional liver-directed treatments, and continuous systemic treatment in patients with liver metastatic pancreatic cancers.",
+            "conclusion": "Surgical resection combined with liver-directed therapies provides superior outcomes for liver metastatic patients."
+          },
+          {
+            "title": "Therapeutic Potential of Fingolimod and Dimethyl Fumarate in Preclinical Pancreatic Cancer Models.",
+            "conclusion": "Fingolimod and DMF exhibit anticancer potential in preclinical models, suggesting a new avenue for treatment."
+          },
+          {
+            "title": "Early cellular plasticity promotes progression and dissemination in pancreatic adenocarcinoma.",
+            "conclusion": "Identifying early molecular changes is crucial for developing effective therapies and understanding tumor progression."
+          },
+          {
+            "title": "Characteristics, Prognosis and Reasons for Opting-Out of Treatment in Patients with Untreated Pancreatic Cancer.",
+            "conclusion": "Factors such as poor performance status lead to high rates of treatment opt-out, indicating areas for increased intervention."
+          }
+        ],
+        "likely_patient_impact": [
+          {
+            "impact": "Patients may have limited treatment options post-progression with current secondary therapies."
+          },
+          {
+            "impact": "Improved surgical options may enhance survival rates for patients with liver metastases."
+          },
+          {
+            "impact": "Emerging therapies like Fingolimod and DMF could offer new hope for patients previously unresponsive to conventional therapies."
+          },
+          {
+            "impact": "Understanding early changes in tumor biology may lead to earlier interventions and better outcomes."
+          },
+          {
+            "impact": "Addressing the reasons for opting out could increase treatment eligible population and potentially improve survival."
+          }
+        ],
+        "practice_considerations": [
+          {
+            "consideration": "Oncologists may need to manage expectations regarding the efficacy of secondary treatments."
+          },
+          {
+            "consideration": "Multidisciplinary approaches including surgery and local therapy should be prioritized in treatment planning for liver metastases."
+          },
+          {
+            "consideration": "Further research is needed to validate the safety and efficacy of Fingolimod and DMF in clinical settings."
+          },
+          {
+            "consideration": "Healthcare providers should focus on identifying patients at risk of opting out to facilitate treatment engagement."
+          },
+          {
+            "consideration": "Continuous monitoring and adaptation of treatment strategies based on emergent tumor biology findings are essential."
+          }
+        ]
+      }
+    }
+  },
+  "3b8e242b1a4c73e626fa79fba91e478ec9eb00f045e93484a60936b082a7a385": {
+    "papers": [
+      {
+        "title": "Efficacy, Safety, and Real-World Aspects of Janus Kinase Inhibitors to Treat Patients With Alopecia Areata.",
+        "abstract": "Alopecia areata (AA) is an autoimmune disease characterized by nonscarring hair loss on the scalp and body, leading to a reduced quality of life and psychosocial burden for patients. The only US Food and Drug Administration&ndash;approved treatments for severe AA are the Janus kinase inhibitors (JAKis) baricitinib, ritlecitinib, and deuruxolitinib. Herein, we discuss the efficacy, safety, and real-world aspects of JAKi treatment for patients with AA for an advanced practice provider audience. We review the clinical characteristics and diagnosis of AA and discuss treatment expectations for patients using JAKis. &nbsp.",
+        "year": 2026,
+        "journal": "Journal of drugs in dermatology : JDD",
+        "pmid": "41779764",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41779764"
+      },
+      {
+        "title": "Efficacy of Intralesional Triamcinolone Acetonide Combined With Cryotherapy Compared to Intralesional Triamcinolone Acetonide Alone in Treating Limited Patchy Alopecia Areata of the Scalp and Face: A Prospective, Randomized, Within-Subject Controlled Trial.",
+        "abstract": "BACKGROUND: Alopecia areata (AA) is a common autoimmune disease characterized by non-scarring hair loss. The disease occurs in both sexes, with no racial or age-related predilection. Many patients experience spontaneous improvement and regrowth of hair, while some patients are resistant to common therapies and others progress to more severe forms of alopecia. The primary treatment for patchy and limited alopecia of the scalp and face is intralesional triamcinolone injection. Previous studies have also reported the efficacy of cryotherapy (liquid nitrogen), which promotes hair regrowth through mechanisms such as local vasodilation and targeting keratinocyte antigens. AIMS: Since both modalities have been used independently, we aimed to evaluate the synergistic effect of both treatments in combination and compare it with triamcinolone injection alone. METHODS: In this prospective, randomized, within-subject controlled trial, 22 participants with limited patchy alopecia affecting the scalp and face were enrolled. Each patient had symmetrical patches randomly assigned to two treatment modalities: one side received a combination of cryotherapy followed by an intralesional injection of triamcinolone acetonide (8 mg/mL for scalp and 4 mg/mL for face), while the contralateral side received intralesional triamcinolone acetonide alone. Treatments were administered in four consecutive sessions at 4-week intervals. The primary outcome was the assessment of hair loss severity using the Severity of Alopecia Tool (SALT) score for the scalp and the ALBAS score for the facial area, measured at each visit. Adverse events were evaluated throughout the treatment period. RESULTS: Both treatment methods demonstrated a statistically significant difference in within-group analysis (p < 0.001). However, a comparison of the two treatments did not reveal any statistically significant superiority between the methods (p > 0.05). Additionally, no major adverse effects were observed. CONCLUSION: This study demonstrated that both combination therapy and triamcinolone injection are equally effective in treating alopecia. However, future research with a larger sample size, extended follow-up, and comparisons of trichoscopic findings is warranted.",
+        "year": 2026,
+        "journal": "Journal of cosmetic dermatology",
+        "pmid": "41622601",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41622601"
+      },
+      {
+        "title": "From Bald to Bold: Reversal of Alopecia Totalis in an Adolescent Using Dupilumab Monotherapy.",
+        "abstract": "INTRODUCTION: Alopecia areata (AA) is an autoimmune condition marked by non-scarring, patchy hair loss of the scalp which progresses in &lt;10% of cases to alopecia totalis (AT), which is marked by complete hair loss from the scalp, eyebrows, and eyelashes. AA is prevalent in pediatric patients and is associated with atopic dermatitis (AD). The interleukin (IL)-4 and IL-13 antagonist dupilumab is approved for use in both pediatric and adult patients with AD and asthma. However, in some cases, dupilumab has shown promising results in regrowing hair in patients with concurrent AA. CASE PRESENTATION: We report a 13-year-old male patient with a past medical history of AD and food atopy, who presented with AA to the scalp. The patient's hormonal lab work-up was within normal limits, and he was treated and failed typical therapies for AA. Within nine months of treatment, the hair loss progressed to AT of the scalp and eyebrows. Dupilumab was then initiated as monotherapy for the patient's AD and AT, leading to regrowth of hair on the scalp and eyebrows within several months and sustained complete hair regeneration after 17 months post dupilumab initiation. CONCLUSION: This case demonstrates the potential use of dupilumab, which has a well-established safety profile, for pediatric patients with AA and its ability to initiate and sustain hair growth for the long term. Dermatologists may consider dupilumab for patients with AA and comorbid AD that have failed a variety of treatments from several drug classes. &nbsp.",
+        "year": 2026,
+        "journal": "Journal of drugs in dermatology : JDD",
+        "pmid": "41779754",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41779754"
+      },
+      {
+        "title": "Significant improvement with ivarmacitinib after suboptimal response to tofacitinib in severe alopecia areata: a case report and literature review.",
+        "abstract": "Alopecia areata (AA) is a chronic, immune-mediated hair loss disorder, in which the JAK-STAT signaling pathway plays an important pathogenic role. Available agents for AA include minoxidil, corticosteroids, immunosuppressants and Janus kinase (JAK) inhibitors, among others. For adults with severe AA, JAK inhibitors have emerged as cornerstone systemic treatments, but the responses to them are variable. Ivarmacitinib is a novel and highly selective JAK1 inhibitor, which has been approved for AA in China recently with little real-world evidence. We present a case of a patient with severe AA who achieved significant improvement with ivarmacitinib after suboptimal response to tofacitinib, and review previous studies on switching therapy between different JAK inhibitors for AA. This case suggests that ivarmacitinib is a viable alternative for tofacitinib-refractory AA, possibly due to its higher JAK1 selectivity. Further studies are required to define ivarmacitinib's optimal position in AA treatment algorithm, and to elucidate underlying mechanisms behind JAK inhibitors, which is essential for more personalized and targeted therapy for severe AA.",
+        "year": 2026,
+        "journal": "Frontiers in immunology",
+        "pmid": "41782872",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41782872"
+      },
+      {
+        "title": "Exploring novel management options for alopecia areata.",
+        "abstract": "Alopecia areata (AA) is a chronic autoimmune disease characterized by a breakdown of immune privilege, resulting in an inflammatory response to hair follicles that can cause hair loss. Beyond its visible manifestations, AA imposes a considerable psychosocial burden and substantial economic impact due to increased health care utilization. There is no cure for AA, and management may be challenging due to the heterogeneic and recurrent nature of the disease. Attenuating the autoimmune response to hair follicles and stimulating hair regrowth in affected areas are key goals of AA treatment. Given its central role in mediating AA-related inflammation, the JAK-STAT pathway is a common target of current pharmacological strategies. Three JAK inhibitors are currently FDA-approved for severe AA: baricitinib, ritlecitinib, and deuruxolitinib. The safety and efficacy of these agents have been demonstrated in phase 3 trials. To support optimal outcomes for patients, there is an opportunity to recognize AA as a complex, immune-mediated condition rather than just a cosmetic concern. Aligning managed care coverage criteria with this clinical perspective and facilitating timely access to therapy may help mitigate the long-term clinical and economic consequences of the disease.",
+        "year": 2026,
+        "journal": "The American journal of managed care",
+        "pmid": "41780025",
+        "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41780025"
+      }
+    ],
+    "analysis": {
+      "summary_agent": {
+        "summary": "Recent research highlights advancements in treatments for Alopecia Areata (AA), focusing on the efficacy of JAK inhibitors, combination therapies, and novel agents like dupilumab.",
+        "key_findings": [
+          {
+            "title": "Efficacy, Safety, and Real-World Aspects of Janus Kinase Inhibitors to Treat Patients With Alopecia Areata",
+            "finding": "JAK inhibitors (baricitinib, ritlecitinib, deuruxolitinib) are FDA-approved and show significant efficacy and safety profiles in AA treatment."
+          },
+          {
+            "title": "Efficacy of Intralesional Triamcinolone Acetonide Combined With Cryotherapy",
+            "finding": "Combination therapy of cryotherapy and triamcinolone is as effective as triamcinolone alone, showing no significant superiority."
+          },
+          {
+            "title": "From Bald to Bold: Reversal of Alopecia Totalis in an Adolescent Using Dupilumab Monotherapy",
+            "finding": "Dupilumab has demonstrated significant hair regrowth for patients with AA and comorbid atopic dermatitis."
+          },
+          {
+            "title": "Significant improvement with ivarmacitinib after suboptimal response to tofacitinib",
+            "finding": "Ivarmacitinib shows promise as a viable alternative treatment for patients who did not respond to other JAK inhibitors."
+          },
+          {
+            "title": "Exploring novel management options for alopecia areata",
+            "finding": "The JAK-STAT pathway is a critical target in treatment, and recent pharmacological strategies have shown positive outcomes in managing AA."
+          }
+        ],
+        "research_trends": [
+          "Increased focus on JAK inhibitors as first-line treatments for severe AA.",
+          "Exploration of combination therapies to enhance effectiveness.",
+          "Investigation of dupilumab for its potential in concurrent atopic conditions and AA.",
+          "Emergence of new selective JAK inhibitors and the importance of patient response variation."
+        ],
+        "citations": [
+          {
+            "title": "Efficacy, Safety, and Real-World Aspects of Janus Kinase Inhibitors to Treat Patients With Alopecia Areata",
+            "year": 2026,
+            "journal": "Journal of drugs in dermatology : JDD",
+            "pmid": "41779764",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/41779764"
+          },
+          {
+            "title": "Efficacy of Intralesional Triamcinolone Acetonide Combined With Cryotherapy",
+            "year": 2026,
+            "journal": "Journal of cosmetic dermatology",
+            "pmid": "41622601",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/41622601"
+          },
+          {
+            "title": "From Bald to Bold: Reversal of Alopecia Totalis in an Adolescent Using Dupilumab Monotherapy",
+            "year": 2026,
+            "journal": "Journal of drugs in dermatology : JDD",
+            "pmid": "41779754",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/41779754"
+          },
+          {
+            "title": "Significant improvement with ivarmacitinib after suboptimal response to tofacitinib",
+            "year": 2026,
+            "journal": "Frontiers in immunology",
+            "pmid": "41782872",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/41782872"
+          },
+          {
+            "title": "Exploring novel management options for alopecia areata",
+            "year": 2026,
+            "journal": "The American journal of managed care",
+            "pmid": "41780025",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/41780025"
+          }
+        ]
+      },
+      "research_agent": {
+        "focus": "Latest treatments for Alopecia areata, including JAK inhibitors and other therapies",
+        "evidence_strength": {
+          "high": [
+            {
+              "title": "Efficacy, Safety, and Real-World Aspects of Janus Kinase Inhibitors to Treat Patients With Alopecia Areata.",
+              "pmid": "41779764"
+            },
+            {
+              "title": "Exploring novel management options for alopecia areata.",
+              "pmid": "41780025"
+            }
+          ],
+          "moderate": [
+            {
+              "title": "Efficacy of Intralesional Triamcinolone Acetonide Combined With Cryotherapy Compared to Intralesional Triamcinolone Acetonide Alone in Treating Limited Patchy Alopecia Areata of the Scalp and Face.",
+              "pmid": "41622601"
+            },
+            {
+              "title": "From Bald to Bold: Reversal of Alopecia Totalis in an Adolescent Using Dupilumab Monotherapy.",
+              "pmid": "41779754"
+            },
+            {
+              "title": "Significant improvement with ivarmacitinib after suboptimal response to tofacitinib in severe alopecia areata: a case report and literature review.",
+              "pmid": "41782872"
+            }
+          ]
+        },
+        "notable_gaps": [
+          "Need for larger sample sizes in clinical trials",
+          "Lack of real-world evidence for newer treatments like ivarmacitinib",
+          "Limited long-term outcome data on dupilumab for specific patient groups",
+          "Comparison studies between different JAK inhibitors and treatment modalities"
+        ],
+        "cited_pmids": [
+          "41779764",
+          "41622601",
+          "41779754",
+          "41782872",
+          "41780025"
+        ]
+      },
+      "methodology_agent": {
+        "methodology_concerns": [
+          "Lack of diversity in participant demographics may limit the generalizability of the findings.",
+          "Some studies have small sample sizes, which can affect the reliability of results.",
+          "Short follow-up periods may not adequately capture long-term efficacy and safety."
+        ],
+        "study_limitations": [
+          "Potential biases in self-reported outcomes, particularly in subjective measures of hair regrowth.",
+          "Variability in the severity and duration of alopecia among participants which may affect treatment response.",
+          "Limited direct comparisons between treatment modalities in some studies may obscure clinically meaningful differences."
+        ],
+        "evidence_cautions": [
+          "Real-world effectiveness of novel treatments like ivarmacitinib may not be well-established due to limited studies.",
+          "Case reports, although informative, provide lower levels of evidence and should be interpreted cautiously.",
+          "While JAK inhibitors show promise, their variable response rates necessitate careful monitoring and personalized treatment strategies."
+        ]
+      },
+      "clinical_agent": {
+        "clinical_relevance": {
+          "recent_treatments": [
+            {
+              "treatment": "Janus kinase inhibitors (JAKis)",
+              "details": [
+                {
+                  "name": "baricitinib",
+                  "approval_status": "FDA-approved for severe AA"
+                },
+                {
+                  "name": "ritlecitinib",
+                  "approval_status": "FDA-approved for severe AA"
+                },
+                {
+                  "name": "deuruxolitinib",
+                  "approval_status": "FDA-approved for severe AA"
+                }
+              ]
+            },
+            {
+              "treatment": "Intralesional Triamcinolone Acetonide with Cryotherapy",
+              "comparison": {
+                "methods": [
+                  "Cryotherapy combined with triamcinolone",
+                  "Triamcinolone alone"
+                ],
+                "finding": "Both methods equally effective"
+              }
+            },
+            {
+              "treatment": "Dupilumab",
+              "notes": "Effective in pediatric patients with concurrent atopic dermatitis (AD) and alopecia totalis (AT)"
+            },
+            {
+              "treatment": "Ivarmacitinib",
+              "notes": "Novel JAK1 inhibitor, effective after tofacitinib failure"
+            }
+          ]
+        },
+        "likely_patient_impact": {
+          "quality_of_life": "Improvement in psychosocial burden due to hair regrowth.",
+          "treatment_expectations": "Managed expectations and quick access to therapy can improve outcomes.",
+          "patient_diversity": "Effective across demographics with some treatments tailored for pediatrics."
+        },
+        "practice_considerations": {
+          "safety_profiles": [
+            "JAK inhibitors and dupilumab show established safety.",
+            "Monitor for adverse effects with new treatments like ivarmacitinib."
+          ],
+          "patient_selection": {
+            "criteria": "Consider patient history, including previous treatment responses and comorbid conditions like AD."
+          },
+          "insurance_and_access": {
+            "notes": "Alignment of managed care coverage with the clinical complexity of AA can support timely treatment."
+          }
+        }
+      }
+    }
+  }
+}
