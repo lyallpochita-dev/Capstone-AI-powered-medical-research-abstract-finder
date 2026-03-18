@@ -6,6 +6,8 @@ import json
 import re
 from typing import Any
 
+from src.observability.langsmith_utils import traceable_if_available
+
 
 def _strip_code_fences(text: str) -> str:
     """Remove markdown code fences around JSON payloads."""
@@ -15,6 +17,7 @@ def _strip_code_fences(text: str) -> str:
     return cleaned.strip()
 
 
+@traceable_if_available(name="openai_json_call", run_type="llm")
 def call_llm_json(prompt: str, model_name: str, api_key: str) -> dict[str, Any]:
     """Call OpenAI and attempt to parse a JSON response."""
     if not api_key:

@@ -12,7 +12,9 @@ from src.agents.research_agent import run_research_agent
 from src.agents.summary_agent import run_summary_agent
 from src.cache.query_cache import QueryCache
 from src.config.settings import settings
+from src.guardrails.medical import apply_analysis_guardrails, validate_medical_search_input
 from src.ingestion.chunking import combine_title_and_abstract
+from src.observability.langsmith_utils import traceable_if_available
 from src.pubmed.pubmed_client import PubMedClient
 from src.vectorstore.faiss_store import FaissStore
 
@@ -181,6 +183,7 @@ def _load_or_build_query_store(
     return store
 
 
+@traceable_if_available(name="medical_search", run_type="chain")
 def run_medical_search(
     query: str,
     embedder,
@@ -191,6 +194,7 @@ def run_medical_search(
     cache_path: Path | None = None,
 ) -> dict[str, Any]:
     """Search PubMed, cache the results, rank semantically, and return top papers."""
+    validate_medical_search_input(query, year_filter=year_filter, mesh_term=mesh_term)
     cache = QueryCache(cache_path or settings.resolve_path(settings.pubmed_cache_path))
     cached_results = cache.get(query, year_filter, mesh_term)
     if cached_results is not None:
@@ -210,6 +214,7 @@ def run_medical_search(
     ranked_records = _hybrid_rank(ranked_records, query=query, mesh_term=mesh_term, top_k=top_k)
     papers = _format_results(ranked_records)
     analysis = _run_agent_analysis(query, papers)
+    analysis = apply_analysis_guardrails(query, papers, analysis)
     payload = {"papers": papers, "analysis": analysis}
     cache.set(query, year_filter, mesh_term, payload)
     return {**payload, "cached": False}

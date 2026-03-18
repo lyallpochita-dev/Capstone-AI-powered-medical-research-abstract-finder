@@ -3,13 +3,17 @@
 from __future__ import annotations
 
 from functools import lru_cache
+from pathlib import Path
 from typing import Any
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, File, HTTPException, UploadFile
 from pydantic import BaseModel, Field
 from requests.exceptions import RequestException
 
+from src.audio.transcription import transcribe_audio_bytes
 from src.config.settings import settings
+from src.documents.parser import extract_text_from_upload
+from src.documents.summarizer import summarize_document_text
 from src.embeddings.embedder import SentenceTransformerEmbedder
 from src.ingestion.index_builder import build_index, load_or_build_index
 from src.rag.rag_pipeline import run_rag_pipeline
@@ -86,3 +90,71 @@ def medical_search_endpoint(payload: MedicalSearchRequest) -> dict[str, Any]:
         raise HTTPException(status_code=502, detail=f"PubMed request failed: {exc}") from exc
     except Exception as exc:
         raise HTTPException(status_code=500, detail=f"Medical search failed: {exc}") from exc
+
+
+@router.post("/summarize-document")
+async def summarize_document_endpoint(file: UploadFile = File(...)) -> dict[str, Any]:
+    try:
+        file_bytes = await file.read()
+        extracted_text = extract_text_from_upload(file.filename or "document", file_bytes)
+        if not extracted_text.strip():
+            raise HTTPException(
+                status_code=400,
+                detail="No readable text was extracted from the uploaded document.",
+            )
+        summary = summarize_document_text(extracted_text, file_name=file.filename or "document")
+        return {
+            "file_name": file.filename or "document",
+            "extracted_characters": len(extracted_text),
+            "summary": summary,
+        }
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except ImportError as exc:
+        raise HTTPException(status_code=500, detail=str(exc)) from exc
+    except HTTPException:
+        raise
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=f"Document summarization failed: {exc}") from exc
+
+
+@router.post("/transcribe-audio")
+async def transcribe_audio_endpoint(file: UploadFile = File(...)) -> dict[str, str]:
+    try:
+        file_bytes = await file.read()
+        transcript = transcribe_audio_bytes(file_bytes, file_name=file.filename or "voice_input.wav")
+        if not transcript:
+            raise HTTPException(status_code=400, detail="Audio transcription returned empty text.")
+        return {"transcript": transcript}
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except ImportError as exc:
+        raise HTTPException(status_code=500, detail=str(exc)) from exc
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=f"Audio transcription failed: {exc}") from exc
+
+
+@router.post("/clear-medical-cache")
+def clear_medical_cache_endpoint() -> dict[str, Any]:
+    try:
+        cache_path = settings.resolve_path(settings.pubmed_cache_path)
+        live_store_dir = settings.root_dir / settings.pubmed_vector_dir
+
+        removed_files: list[str] = []
+
+        if cache_path.exists():
+            cache_path.unlink()
+            removed_files.append(str(cache_path.name))
+
+        if live_store_dir.exists():
+            for file_path in live_store_dir.iterdir():
+                if file_path.is_file():
+                    file_path.unlink()
+                    removed_files.append(str(Path("pubmed_live_store") / file_path.name))
+
+        return {
+            "status": "cleared",
+            "removed_files": removed_files,
+        }
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=f"Failed to clear medical cache: {exc}") from exc

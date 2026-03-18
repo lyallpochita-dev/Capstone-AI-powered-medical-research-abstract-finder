@@ -32,6 +32,10 @@ class Settings:
         self.ncbi_api_key = os.getenv("NCBI_API_KEY", "")
         self.ncbi_email = os.getenv("NCBI_EMAIL", "")
         self.ncbi_tool = os.getenv("NCBI_TOOL", "medical_research_rag")
+        self.langsmith_tracing = os.getenv("LANGSMITH_TRACING", "false").lower() == "true"
+        self.langsmith_api_key = os.getenv("LANGSMITH_API_KEY", "")
+        self.langsmith_endpoint = os.getenv("LANGSMITH_ENDPOINT", "")
+        self.langsmith_project = os.getenv("LANGSMITH_PROJECT", "medical_research_rag")
 
     def resolve_path(self, relative_path: Path) -> Path:
         """Resolve a project-relative path and create parents if needed."""

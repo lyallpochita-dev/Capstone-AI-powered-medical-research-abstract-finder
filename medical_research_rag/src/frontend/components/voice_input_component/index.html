@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browser Voice Input</title>
+    <script src="https://unpkg.com/streamlit-component-lib@2.0.0/dist/index.js"></script>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: transparent;
+        color: #1f2937;
+      }
+      .wrapper {
+        border: 1px solid #d1d5db;
+        border-radius: 12px;
+        padding: 14px;
+        background: #ffffff;
+      }
+      .row {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      button {
+        border: none;
+        border-radius: 10px;
+        padding: 10px 14px;
+        background: #0f766e;
+        color: white;
+        cursor: pointer;
+        font-size: 14px;
+      }
+      button.secondary {
+        background: #475569;
+      }
+      button:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+      }
+      .status {
+        font-size: 13px;
+        color: #475569;
+      }
+      .transcript {
+        margin-top: 12px;
+        padding: 10px;
+        border-radius: 10px;
+        background: #f8fafc;
+        min-height: 54px;
+        white-space: pre-wrap;
+      }
+      .hint {
+        margin-top: 8px;
+        font-size: 12px;
+        color: #64748b;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="row">
+        <button id="startBtn" type="button">Start Listening</button>
+        <button id="stopBtn" type="button" class="secondary" disabled>Stop</button>
+        <span id="status" class="status">Idle</span>
+      </div>
+      <div id="transcript" class="transcript">Say your medical search query here.</div>
+      <div class="hint">
+        Uses your browser's speech recognition. Best results are typically in Chrome or Edge.
+      </div>
+    </div>
+
+    <script>
+      const statusEl = document.getElementById("status");
+      const transcriptEl = document.getElementById("transcript");
+      const startBtn = document.getElementById("startBtn");
+      const stopBtn = document.getElementById("stopBtn");
+
+      const SpeechRecognition =
+        window.SpeechRecognition || window.webkitSpeechRecognition;
+
+      let recognition = null;
+      let finalTranscript = "";
+
+      function setStatus(text) {
+        statusEl.textContent = text;
+      }
+
+      function sendValue(payload) {
+        if (window.Streamlit) {
+          window.Streamlit.setComponentValue(payload);
+        }
+      }
+
+      function setFrameHeight() {
+        if (window.Streamlit) {
+          window.Streamlit.setFrameHeight(document.body.scrollHeight);
+        }
+      }
+
+      function resetState() {
+        startBtn.disabled = false;
+        stopBtn.disabled = true;
+      }
+
+      if (!SpeechRecognition) {
+        setStatus("Browser speech recognition is not supported.");
+        transcriptEl.textContent =
+          "Speech recognition is not available in this browser. Use Chrome or Edge, or upload audio below.";
+        startBtn.disabled = true;
+        stopBtn.disabled = true;
+        sendValue({
+          status: "unsupported",
+          transcript: "",
+          error:
+            "Browser speech recognition is not supported in this browser.",
+        });
+        setFrameHeight();
+      } else {
+        recognition = new SpeechRecognition();
+        recognition.lang = "en-US";
+        recognition.interimResults = true;
+        recognition.continuous = false;
+
+        recognition.onstart = () => {
+          finalTranscript = "";
+          transcriptEl.textContent = "Listening...";
+          setStatus("Listening");
+          startBtn.disabled = true;
+          stopBtn.disabled = false;
+          sendValue({ status: "listening", transcript: "" });
+        };
+
+        recognition.onresult = (event) => {
+          let interimTranscript = "";
+          for (let i = event.resultIndex; i < event.results.length; i += 1) {
+            const chunk = event.results[i][0].transcript;
+            if (event.results[i].isFinal) {
+              finalTranscript += chunk + " ";
+            } else {
+              interimTranscript += chunk;
+            }
+          }
+          const shownText = (finalTranscript + interimTranscript).trim();
+          transcriptEl.textContent = shownText || "Listening...";
+          sendValue({
+            status: "listening",
+            transcript: shownText,
+          });
+          setFrameHeight();
+        };
+
+        recognition.onerror = (event) => {
+          resetState();
+          const message = event.error || "Speech recognition failed.";
+          setStatus("Error");
+          transcriptEl.textContent = `Error: ${message}`;
+          sendValue({
+            status: "error",
+            transcript: finalTranscript.trim(),
+            error: message,
+          });
+          setFrameHeight();
+        };
+
+        recognition.onend = () => {
+          resetState();
+          const cleanTranscript = finalTranscript.trim();
+          setStatus(cleanTranscript ? "Transcript ready" : "Idle");
+          if (cleanTranscript) {
+            transcriptEl.textContent = cleanTranscript;
+            sendValue({
+              status: "done",
+              transcript: cleanTranscript,
+            });
+          } else {
+            transcriptEl.textContent = "No speech detected.";
+            sendValue({
+              status: "idle",
+              transcript: "",
+            });
+          }
+          setFrameHeight();
+        };
+
+        startBtn.addEventListener("click", () => {
+          try {
+            recognition.start();
+          } catch (error) {
+            setStatus("Error");
+            transcriptEl.textContent = `Error: ${error}`;
+            sendValue({
+              status: "error",
+              transcript: finalTranscript.trim(),
+              error: String(error),
+            });
+            setFrameHeight();
+          }
+        });
+
+        stopBtn.addEventListener("click", () => {
+          recognition.stop();
+        });
+
+        setFrameHeight();
+      }
+
+      window.addEventListener("load", () => {
+        if (window.Streamlit) {
+          window.Streamlit.setComponentReady();
+          window.Streamlit.setFrameHeight(document.body.scrollHeight);
+        }
+      });
+    </script>
+  </body>
+</html>
